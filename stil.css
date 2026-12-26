@@ -147,3 +147,19 @@ footer nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0;font-size:15px}
 @media(max-width:560px){.names{columns:1}}
 .ara{display:none}
 @media(max-width:700px){.ara{display:block;position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:5;padding:15px;border-radius:8px;background:var(--lime);color:var(--deep);font-weight:700;text-align:center;text-decoration:none}footer{padding-bottom:104px}header .btn{display:none}}
+.next{margin-top:56px}
+h3.next{margin-top:36px}
+.sheet h3 a,.names a,.guides a{color:var(--blue)}
+.guide{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(32px,6vw,96px);align-items:start}
+.guide aside{order:2;position:sticky;top:104px;border-top:3px solid var(--blue)}
+.guide dl{margin:0}.guide dl div{padding:12px 0;border-bottom:1px solid var(--line)}
+.guide dt{color:var(--soft);font-size:15px}.guide dd{margin:0;font-weight:600}
+.guide .prose>:first-child{margin-top:0}
+.guide li,.guide .prose>p{color:var(--ink)}
+.guide ol,.guide ul{padding-left:24px;margin:8px 0 0}
+.guide li::marker{color:var(--blue);font-weight:700}
+.guide .safe{border-left:4px solid #d9822b;padding:4px 0 4px 16px;margin-bottom:32px}
+.guide figure{margin:0 0 32px}.guide figure svg{display:block;width:100%;max-width:600px;height:auto}
+.guide figcaption,.guide .note,.guide .src li{font-size:15px;color:var(--soft)}
+.guide figcaption{margin-top:10px}.guide .src{overflow-wrap:anywhere}
+@media(max-width:940px){.guide{grid-template-columns:minmax(0,1fr)}.guide aside{order:0;position:static}}
