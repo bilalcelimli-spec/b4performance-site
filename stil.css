@@ -163,3 +163,11 @@ h3.next{margin-top:36px}
 .guide figcaption,.guide .note,.guide .src li{font-size:15px;color:var(--soft)}
 .guide figcaption{margin-top:10px}.guide .src{overflow-wrap:anywhere}
 @media(max-width:940px){.guide{grid-template-columns:minmax(0,1fr)}.guide aside{order:0;position:static}}
+.more{margin-top:22px;font-weight:700}.more a{color:var(--blue)}
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.samples{display:grid;gap:clamp(56px,8vw,104px)}
+.samples article{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:clamp(28px,6vw,88px);align-items:center}
+.paper{display:block;border:1px solid var(--line);box-shadow:0 10px 30px #0312301f}
+.paper img{width:100%;height:auto}
+.samples ul{margin:22px 0 30px;padding-left:22px}.samples li{margin-top:8px}.samples li::marker{color:var(--blue)}
+@media(max-width:760px){.samples article{grid-template-columns:minmax(0,1fr)}}
