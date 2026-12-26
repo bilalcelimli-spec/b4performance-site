@@ -1,0 +1,27 @@
+# Render ayarı. Bu dosya herkese açık site deposunun kökünde durur; gizli bilgi yazılmaz.
+services:
+  - type: web
+    name: b4performance-site
+    runtime: static
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "frame-ancestors 'none'"
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=31536000
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /font/*
+        name: Cache-Control
+        value: public, max-age=2592000
+      - path: /img/*
+        name: Cache-Control
+        value: public, max-age=604800
