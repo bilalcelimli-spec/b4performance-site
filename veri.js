@@ -17,7 +17,7 @@ window.VERI = {
      "video": true
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; hava topu ve yorgunluk takibi",
      "video": true
     },
@@ -83,7 +83,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü ve yorgunluk takibi",
      "video": true
     },
@@ -164,7 +164,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; literatürde en çok kullanılan ölçüt",
      "video": true
     },
@@ -230,7 +230,7 @@ window.VERI = {
      "video": true
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; sıçrayarak atış",
      "video": true
     },
@@ -326,7 +326,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Tüm branşlar: dikey patlayıcı güç ve yorgunluk takibi.",
      "video": true
     },
@@ -397,7 +397,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Çıkış ve dönüş için bacak patlayıcı gücü.",
      "video": true
     },
@@ -438,7 +438,7 @@ window.VERI = {
      "video": true
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; servis ve çıkışların temeli.",
      "video": true
     },
@@ -534,7 +534,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; madalyalı gençleri ayırt etmiştir.",
      "video": true
     },
@@ -615,7 +615,7 @@ window.VERI = {
      "video": true
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Sıçrama gücü; yer ve atlama beygiri için.",
      "video": true
     },
@@ -676,7 +676,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; tekme frekansıyla ilişkilidir.",
      "video": true
     },
@@ -747,7 +747,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Atışlardaki bacak patlayıcı gücü.",
      "video": true
     },
@@ -793,7 +793,7 @@ window.VERI = {
      "video": true
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; smaç sıçraması ve hamle çıkışı.",
      "video": true
     },
@@ -874,7 +874,7 @@ window.VERI = {
      "video": false
     },
     {
-     "ad": "Countermovement jump",
+     "ad": "Dikey sıçrama (CMJ)",
      "neden": "Bacak patlayıcı gücü; topspin vuruşunun bacak itişi.",
      "video": true
     },
