@@ -248,3 +248,30 @@ h3.next{margin-top:36px}
 @media(prefers-reduced-motion:reduce){.ara{transition:none}}
 /* Açı rehberlerinin şemaları */
 .aci{max-width:460px}.aci svg{display:block;width:100%;height:auto}
+/* İlk test günü */
+.gun{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(28px,5vw,88px)}
+.gun h2{font-size:clamp(26px,2.6vw,36px)}
+.genis-kutu{grid-column:1/-1}.genis-kutu p{margin-top:14px;max-width:62ch}
+.yapilacak{margin:18px 0 0;padding:0;list-style:none}
+.yapilacak li{border-top:1px solid var(--line)}
+.yapilacak label{display:flex;gap:14px;padding:13px 0;cursor:pointer}
+.yapilacak input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:var(--blue)}
+.yapilacak input:checked+span{color:var(--soft)}
+.sira{border-collapse:collapse;width:100%;max-width:760px;margin-top:18px}
+.sira th,.sira td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--line)}
+.sira th{width:38%;font-weight:600}.sira a{display:inline-block;padding:9px 0;margin:-9px 0}
+.yazdir{margin-top:26px;border:0;font:inherit;font-weight:700;cursor:pointer}.yazdir[hidden]{display:none}
+@media(max-width:940px){.gun{grid-template-columns:minmax(0,1fr);gap:40px}}
+@page{size:A4;margin:14mm}
+@media print{
+ header,footer,.call,.ara,.crumb,.yazdir,.gec{display:none!important}
+ body{font-size:9.5pt;line-height:1.35;color:#000;background:#fff}
+ .top,.top h1,.top .lead{background:none!important;color:#000!important}
+ .band{padding:0 0 10pt!important}.top h1{font-size:20pt}.top .lead{font-size:11pt;margin-top:4pt}
+ .gun{display:block;columns:2;column-gap:24pt}.gun>div{margin-bottom:10pt}.genis-kutu{break-inside:avoid}
+ .gun h2{font-size:13pt;margin:0;break-after:avoid}.yapilacak{margin-top:4pt}
+ .yapilacak li,.sira tr{break-inside:avoid}.yapilacak label{padding:3pt 0;gap:7pt}
+ .yapilacak input{width:12pt;height:12pt;margin:1pt 0 0}
+ .sira{margin-top:4pt}.sira th,.sira td{padding:3pt 6pt 3pt 0}.sira a{padding:0;margin:0}.genis-kutu p{margin-top:4pt}
+ a{color:#000;text-decoration:none}
+}

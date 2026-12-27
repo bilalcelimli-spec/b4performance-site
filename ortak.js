@@ -7,6 +7,9 @@ if(menu){
  document.addEventListener('click',e=>{if(menu.open&&!menu.contains(e.target))kapat()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){kapat();menu.querySelector('summary').focus()}});
 }
+// Düğme yalnız çalışabildiği yerde görünür.
+const yazdir=document.querySelector('.yazdir');
+if(yazdir){yazdir.hidden=false;yazdir.onclick=()=>window.print()}
 // Açılışın ve iletişim bölümünün kendi düğmeleri var; onlar görünürken alttaki düğme gizlenir.
 if(ara&&'IntersectionObserver' in window){
  const gorunen=new Set(), izle=new IntersectionObserver(l=>{for(const x of l)gorunen[x.isIntersecting?'add':'delete'](x.target);ara.classList.toggle('yok',gorunen.size>0)});
