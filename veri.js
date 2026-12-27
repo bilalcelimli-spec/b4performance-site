@@ -1,6 +1,6 @@
 window.VERI = {
- "test": 196,
- "video": 61,
+ "test": 225,
+ "video": 74,
  "branslar": [
   {
    "ad": "Futbol",
@@ -496,7 +496,7 @@ window.VERI = {
   },
   {
    "ad": "Güreş",
-   "toplam": 39,
+   "toplam": 44,
    "testler": [
     {
      "ad": "Güreşe Özgü Kondisyon Testi – toplam atış (Specific Wrestling Fitness Test, SWFT)",
@@ -769,6 +769,280 @@ window.VERI = {
     {
      "ad": "Otur-Uzan Esneklik Testi (Sit and Reach)",
      "neden": "Bel ve arka bacak esnekliği.",
+     "video": false
+    }
+   ]
+  },
+  {
+   "ad": "Karate",
+   "toplam": 39,
+   "testler": [
+    {
+     "ad": "30 İkili Yumruk Hızı (SPFT)",
+     "neden": "Temel ikili yumruğun tekrar hızı; güvenirliği en iyi bilinen karate testlerinden.",
+     "video": false
+    },
+    {
+     "ad": "30 Mawashi-geri Hızı (SPFT)",
+     "neden": "Baş yüksekliğinde art arda mawashi-geri hızı; karate düzeyiyle ilişkilidir.",
+     "video": true
+    },
+    {
+     "ad": "30 Kalça Dönüşü Hızı (SPFT)",
+     "neden": "Yumruk ve tekmeyi başlatan kalça dönüşünün hızı; kata ve kumite için ortak.",
+     "video": false
+    },
+    {
+     "ad": "Mawashi-geri Yüksekliği (boya oranı, SPFT)",
+     "neden": "Mawashi-gerinin boya göre ulaştığı yükseklik; katada ve jodan tekmede belirleyici.",
+     "video": false
+    },
+    {
+     "ad": "Karateye Özgü Yön Değiştirme Testi",
+     "neden": "Gardda kayma, yumruk ve tekmeyi birleştiren karateye özgü yön değiştirme hızı.",
+     "video": true
+    },
+    {
+     "ad": "Durarak uzun atlama",
+     "neden": "Yatay patlayıcı güç; İspanya federasyonu kamplarında genç karatecilerde ölçülmüştür.",
+     "video": false
+    },
+    {
+     "ad": "Dikey sıçrama (CMJ)",
+     "neden": "Bacak patlayıcı gücü; hücum adımının ve tekmenin temeli.",
+     "video": true
+    },
+    {
+     "ad": "10 m sprint",
+     "neden": "İlk adım çabukluğu ve ivmelenme; hücuma çıkışla ilgilidir.",
+     "video": true
+    },
+    {
+     "ad": "20 m Mekik Koşusu (Beep Test)",
+     "neden": "Aerobik dayanıklılık; genç karateciler için yayımlanmış federasyon verisi vardır.",
+     "video": false
+    },
+    {
+     "ad": "Otur-Uzan Esneklik Testi (Sit and Reach)",
+     "neden": "Arka bacak ve bel esnekliği; genç karateci verisiyle karşılaştırılabilir.",
+     "video": false
+    },
+    {
+     "ad": "Yan (Açık) Spagat Açıklığı",
+     "neden": "Yan açılış; yoko-geri, mawashi-geri ve derin kata duruşları için gerekir.",
+     "video": false
+    },
+    {
+     "ad": "Y Denge Testi - Alt Ekstremite (Bileşik Skor)",
+     "neden": "Tek ayak üzerinde denge ve uzanma; katada ve tekmede destek bacağını gösterir.",
+     "video": false
+    }
+   ]
+  },
+  {
+   "ad": "Boks",
+   "toplam": 37,
+   "testler": [
+    {
+     "ad": "Torbada 10 Saniye Düz Yumruk Testi",
+     "neden": "Torbada kısa süreli el hızı; ekipmanı her boks salonunda bulunur.",
+     "video": true
+    },
+    {
+     "ad": "Tek Kolla Sağlık Topu Düz Yumruk Atışı (2 kg)",
+     "neden": "Düz yumruk hareketinde itiş gücü; ön ve arka el ayrı izlenir.",
+     "video": false
+    },
+    {
+     "ad": "Dikey sıçrama (CMJ)",
+     "neden": "Bacak patlayıcı gücü; elit boksörlerde yumruk darbesiyle ilişkilidir.",
+     "video": true
+    },
+    {
+     "ad": "Durarak uzun atlama",
+     "neden": "Yatay patlayıcı güç; ileri atılma ve arka bacak itişi.",
+     "video": false
+    },
+    {
+     "ad": "Oturarak Sağlık Topu Göğüs Atışı",
+     "neden": "Üst gövde itiş gücü; torba testini güç yönünden tamamlar.",
+     "video": false
+    },
+    {
+     "ad": "10 m sprint",
+     "neden": "İlk adım çabukluğu ve kısa ivmelenme.",
+     "video": true
+    },
+    {
+     "ad": "Çeviklik T Testi (T-Test)",
+     "neden": "Çok yönlü yer değiştirme; elit boksörlerde güvenirliği yüksektir.",
+     "video": true
+    },
+    {
+     "ad": "Şınav (Maksimum Tekrar)",
+     "neden": "İtiş kas dayanıklılığı; genç boksör bataryalarında yer alır.",
+     "video": false
+    },
+    {
+     "ad": "60 Saniye Mekik",
+     "neden": "Karın dayanıklılığı; genç boksör bataryalarında yer alır.",
+     "video": false
+    },
+    {
+     "ad": "20 m Mekik Koşusu (Beep Test)",
+     "neden": "Raundlar arası toparlanmayı destekleyen aerobik güç.",
+     "video": false
+    }
+   ]
+  },
+  {
+   "ad": "Kick boks",
+   "toplam": 38,
+   "testler": [
+    {
+     "ad": "Kick Boks Anaerobik Sürat Testi – en iyi set (KAST)",
+     "neden": "Yumruk-tekme serisinde özgü sürat; elit sporcuyu ayırt eder.",
+     "video": true
+    },
+    {
+     "ad": "Kick Boks Anaerobik Sürat Testi – toplam süre (KAST 5 set)",
+     "neden": "Kısa aralarla yinelenen yumruk-tekme serilerinde dayanıklılık.",
+     "video": false
+    },
+    {
+     "ad": "Tekme Frekans Hızı Testi 10 saniye (FSKT-10s)",
+     "neden": "10 saniyede tekme hızı; genç kick boksçularda güvenirliği yüksektir.",
+     "video": true
+    },
+    {
+     "ad": "Çoklu Tekme Frekans Hızı Testi – toplam tekme (FSKT-mult)",
+     "neden": "Beş kısa sette tekme kapasitesi; muay thaide de kullanılmıştır.",
+     "video": false
+    },
+    {
+     "ad": "Dikey sıçrama (CMJ)",
+     "neden": "Bacak patlayıcı gücü; tekme ve sıçramalı tekniklerin temeli.",
+     "video": true
+    },
+    {
+     "ad": "Durarak uzun atlama",
+     "neden": "Yatay patlayıcı güç; mesafe kapatma ve ileri atılma.",
+     "video": false
+    },
+    {
+     "ad": "10 m sprint",
+     "neden": "İlk adım çabukluğu ve ivmelenme.",
+     "video": true
+    },
+    {
+     "ad": "Çeviklik T Testi (T-Test)",
+     "neden": "Çok yönlü yer değiştirme çevikliği.",
+     "video": true
+    },
+    {
+     "ad": "Oturarak Sağlık Topu Göğüs Atışı",
+     "neden": "Üst gövde itiş gücü.",
+     "video": false
+    },
+    {
+     "ad": "Otur-Uzan Esneklik Testi (Sit and Reach)",
+     "neden": "Arka bacak ve bel esnekliği; tekme yüksekliği için.",
+     "video": false
+    },
+    {
+     "ad": "Öne Aktif Bacak Kaldırma Açısı (duvarda)",
+     "neden": "Yüksek tekme için gereken aktif kalça esnekliği, iki bacakta ayrı.",
+     "video": false
+    },
+    {
+     "ad": "Y Denge Testi - Alt Ekstremite (Bileşik Skor)",
+     "neden": "Tekme sırasında destek bacağının dinamik dengesi.",
+     "video": false
+    },
+    {
+     "ad": "60 Saniye Mekik",
+     "neden": "Tekme ve yumrukta çalışan karın kaslarının dayanıklılığı.",
+     "video": false
+    },
+    {
+     "ad": "20 m Mekik Koşusu (Beep Test)",
+     "neden": "Raundlar arası toparlanma için aerobik güç.",
+     "video": false
+    }
+   ]
+  },
+  {
+   "ad": "Eskrim",
+   "toplam": 36,
+   "testler": [
+    {
+     "ad": "Eskrim Yön Değiştirme Testi (4-2-2-4 m)",
+     "neden": "Eskrim adımıyla kısa mesafede yön değiştirme; mesafe oyununun temeli.",
+     "video": true
+    },
+    {
+     "ad": "Tekrarlı Hamle Testi (RLA, 5 tur x 5 hamle)",
+     "neden": "Yorgunken hamleyi ve geri çekilmeyi yineleme; uzun eleme maçları için.",
+     "video": false
+    },
+    {
+     "ad": "Hamle Mesafesi",
+     "neden": "Tek hamleyle alınan mesafe; hücumun ulaştığı yer.",
+     "video": false
+    },
+    {
+     "ad": "7 m İleri Eskrim Adımı Sürati",
+     "neden": "Rakibe yaklaşırken ileri adım sürati.",
+     "video": true
+    },
+    {
+     "ad": "7 m Geri Eskrim Adımı Sürati",
+     "neden": "Savunmada geri adımla mesafe açma sürati.",
+     "video": true
+    },
+    {
+     "ad": "Durarak uzun atlama",
+     "neden": "Yatay patlayıcı güç; hamle hızı ve yön değiştirmeyle en çok ilişkili test.",
+     "video": false
+    },
+    {
+     "ad": "Dikey sıçrama (CMJ)",
+     "neden": "Bacak patlayıcı gücü; hamle hızıyla ilişkilidir.",
+     "video": true
+    },
+    {
+     "ad": "Tek bacak CMJ",
+     "neden": "Ön ve arka bacağı ayrı gösterir; hamlede arka bacak iter, ön bacak frenler.",
+     "video": true
+    },
+    {
+     "ad": "10 m sprint",
+     "neden": "Genel ivmelenme; Alman federasyonunun genç bataryasında yer alır.",
+     "video": true
+    },
+    {
+     "ad": "Değiştirilmiş Çeviklik T Testi (MAT, 5 m / 2,5 m)",
+     "neden": "Kısa alanda genel çeviklik; federasyonun 5 m T testine yakındır.",
+     "video": true
+    },
+    {
+     "ad": "Otur-Uzan Esneklik Testi (Sit and Reach)",
+     "neden": "Uyluk arkası ve bel esnekliği; federasyon bataryasında gövdeyi öne eğme testi de var.",
+     "video": false
+    },
+    {
+     "ad": "Y Denge Testi - Alt Ekstremite (Bileşik Skor)",
+     "neden": "Tek bacakta dinamik denge; ön ve arka bacağı karşılaştırır.",
+     "video": false
+    },
+    {
+     "ad": "20 m Mekik Koşusu (Beep Test)",
+     "neden": "Uzun turnuva gününde maçlar arası toparlanma için aerobik güç.",
+     "video": false
+    },
+    {
+     "ad": "Plank (Ön Köprü) Duruş Süresi",
+     "neden": "Hamle ve geri çekilmede gövdeyi dik tutan dayanıklılık.",
      "video": false
     }
    ]
