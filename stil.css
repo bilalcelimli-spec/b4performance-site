@@ -246,3 +246,5 @@ h3.next{margin-top:36px}
 }
 @media(max-width:380px){.pick button{padding:0 14px}.menu nav{column-gap:16px}}
 @media(prefers-reduced-motion:reduce){.ara{transition:none}}
+/* Açı rehberlerinin şemaları */
+.aci{max-width:460px}.aci svg{display:block;width:100%;height:auto}
