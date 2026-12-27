@@ -1,9 +1,10 @@
 window.VERI = {
- "test": 225,
- "video": 74,
+ "test": 236,
+ "video": 118,
  "branslar": [
   {
    "ad": "Futbol",
+   "yol": "/futbol-testleri/",
    "toplam": 40,
    "testler": [
     {
@@ -60,6 +61,7 @@ window.VERI = {
   },
   {
    "ad": "Basketbol",
+   "yol": "/basketbol-testleri/",
    "toplam": 45,
    "testler": [
     {
@@ -146,6 +148,7 @@ window.VERI = {
   },
   {
    "ad": "Voleybol",
+   "yol": "/voleybol-testleri/",
    "toplam": 45,
    "testler": [
     {
@@ -222,6 +225,7 @@ window.VERI = {
   },
   {
    "ad": "Hentbol",
+   "yol": "/hentbol-testleri/",
    "toplam": 46,
    "testler": [
     {
@@ -298,6 +302,7 @@ window.VERI = {
   },
   {
    "ad": "Atletizm",
+   "yol": "/atletizm-testleri/",
    "toplam": 46,
    "testler": [
     {
@@ -354,6 +359,7 @@ window.VERI = {
   },
   {
    "ad": "Yüzme",
+   "yol": "/yuzme-testleri/",
    "toplam": 37,
    "testler": [
     {
@@ -394,7 +400,7 @@ window.VERI = {
     {
      "ad": "Kulaç Sayısı (25 m)",
      "neden": "Kulaç boyu ve teknik verimliliği izler.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Dikey sıçrama (CMJ)",
@@ -409,7 +415,7 @@ window.VERI = {
     {
      "ad": "Barfiks (Maksimum Tekrar)",
      "neden": "Çekiş kuvveti takibi; tekrar sayısının yüzme derecesiyle ilişkisi gösterilmemiştir.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Dönüş Süresi (5 m giriş + 10 m çıkış)",
@@ -420,6 +426,7 @@ window.VERI = {
   },
   {
    "ad": "Tenis",
+   "yol": "/tenis-testleri/",
    "toplam": 45,
    "testler": [
     {
@@ -465,7 +472,7 @@ window.VERI = {
     {
      "ad": "Şınav (Maksimum Tekrar)",
      "neden": "Üst gövde kuvvet dayanıklılığı; omuz kuşağı sağlamlığı.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Yo-Yo Aralıklı Toparlanma Testi Seviye 1 (Yo-Yo IR1)",
@@ -496,27 +503,28 @@ window.VERI = {
   },
   {
    "ad": "Güreş",
+   "yol": "/gures-testleri/",
    "toplam": 44,
    "testler": [
     {
      "ad": "Güreşe Özgü Kondisyon Testi – toplam atış (Specific Wrestling Fitness Test, SWFT)",
      "neden": "Maç temposunda tekrarlı atış gücünü ve dayanıklılığını gösterir.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Barfiks (Maksimum Tekrar)",
      "neden": "Üst gövde çekiş dayanıklılığı; güreş normlarının temel testi.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Şınav (Maksimum Tekrar)",
      "neden": "İtiş kas dayanıklılığını gösterir.",
-     "video": false
+     "video": true
     },
     {
      "ad": "60 Saniye Mekik",
      "neden": "Karın dayanıklılığı; güreşçi profillerinde standart test.",
-     "video": false
+     "video": true
     },
     {
      "ad": "El Kavrama Kuvveti",
@@ -572,6 +580,7 @@ window.VERI = {
   },
   {
    "ad": "Jimnastik",
+   "yol": "/jimnastik-testleri/",
    "toplam": 38,
    "testler": [
     {
@@ -582,7 +591,7 @@ window.VERI = {
     {
      "ad": "Asılı Bacak Kaldırma (ayak uçları bara)",
      "neden": "Karın ve kalça bükücü kuvvet devamlılığı.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Amut Duruşu Süresi",
@@ -592,7 +601,7 @@ window.VERI = {
     {
      "ad": "Açık Bacak Kuvvet Amudu (press) Tekrarı",
      "neden": "Kuvvet-koordinasyon; temel cimnastik kuvveti.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Ön-Arka Spagat Açıklığı",
@@ -607,7 +616,7 @@ window.VERI = {
     {
      "ad": "Omuz Esnekliği (yüzüstü sopa kaldırma)",
      "neden": "Aktif omuz esnekliği; amut ve köprü çizgisi.",
-     "video": false
+     "video": true
     },
     {
      "ad": "20 m sprint",
@@ -627,12 +636,12 @@ window.VERI = {
     {
      "ad": "Barfiks (Maksimum Tekrar)",
      "neden": "Çekiş kuvvet devamlılığı; bar ve halka için.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Şınav (Maksimum Tekrar)",
      "neden": "İtiş kuvvet devamlılığı; destek hareketleri için.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Cimnastik Çeviklik Testi (yer minderi çaprazı)",
@@ -642,7 +651,7 @@ window.VERI = {
     {
      "ad": "Öne Aktif Bacak Kaldırma Açısı (duvarda)",
      "neden": "Aktif kalça esnekliği; ritmik ve denge aleti.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Trampolin 10 Sıçrama Süresi (FIG)",
@@ -658,6 +667,7 @@ window.VERI = {
   },
   {
    "ad": "Tekvando",
+   "yol": "/tekvando-testleri/",
    "toplam": 41,
    "testler": [
     {
@@ -668,7 +678,7 @@ window.VERI = {
     {
      "ad": "Çoklu Tekme Frekans Hızı Testi – toplam tekme (FSKT-mult)",
      "neden": "Tekrarlı yüksek şiddetli tekme kapasitesi.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Tekvandoya Özgü Çeviklik Testi (TSAT)",
@@ -708,7 +718,7 @@ window.VERI = {
     {
      "ad": "60 Saniye Mekik",
      "neden": "Gövde dayanıklılığı; Kore normlarında standart.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Y Denge Testi - Alt Ekstremite (Bileşik Skor)",
@@ -718,23 +728,24 @@ window.VERI = {
     {
      "ad": "Öne Aktif Bacak Kaldırma Açısı (duvarda)",
      "neden": "Tekme yüksekliği için gereken aktif kalça esnekliğini iki bacakta ayrı gösterir.",
-     "video": false
+     "video": true
     }
    ]
   },
   {
    "ad": "Judo",
+   "yol": "/judo-testleri/",
    "toplam": 36,
    "testler": [
     {
      "ad": "Özel Judo Kondisyon Testi – toplam atış (Special Judo Fitness Test, SJFT)",
      "neden": "Judoya özgü tekrarlı atış kapasitesinin en yaygın ölçüsü.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Judogi ile dinamik barfiks testi (Judogi Chin-up)",
      "neden": "Kumi-kata için dinamik tutuş–çekiş dayanıklılığı.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Judogi ile izometrik barfiks asılma testi (Judogi Isometric Chin-up)",
@@ -775,12 +786,13 @@ window.VERI = {
   },
   {
    "ad": "Karate",
+   "yol": "/karate-testleri/",
    "toplam": 39,
    "testler": [
     {
      "ad": "30 İkili Yumruk Hızı (SPFT)",
      "neden": "Temel ikili yumruğun tekrar hızı; güvenirliği en iyi bilinen karate testlerinden.",
-     "video": false
+     "video": true
     },
     {
      "ad": "30 Mawashi-geri Hızı (SPFT)",
@@ -841,6 +853,7 @@ window.VERI = {
   },
   {
    "ad": "Boks",
+   "yol": "/boks-testleri/",
    "toplam": 37,
    "testler": [
     {
@@ -881,12 +894,12 @@ window.VERI = {
     {
      "ad": "Şınav (Maksimum Tekrar)",
      "neden": "İtiş kas dayanıklılığı; genç boksör bataryalarında yer alır.",
-     "video": false
+     "video": true
     },
     {
      "ad": "60 Saniye Mekik",
      "neden": "Karın dayanıklılığı; genç boksör bataryalarında yer alır.",
-     "video": false
+     "video": true
     },
     {
      "ad": "20 m Mekik Koşusu (Beep Test)",
@@ -897,6 +910,7 @@ window.VERI = {
   },
   {
    "ad": "Kick boks",
+   "yol": "/kick-boks-testleri/",
    "toplam": 38,
    "testler": [
     {
@@ -917,7 +931,7 @@ window.VERI = {
     {
      "ad": "Çoklu Tekme Frekans Hızı Testi – toplam tekme (FSKT-mult)",
      "neden": "Beş kısa sette tekme kapasitesi; muay thaide de kullanılmıştır.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Dikey sıçrama (CMJ)",
@@ -952,7 +966,7 @@ window.VERI = {
     {
      "ad": "Öne Aktif Bacak Kaldırma Açısı (duvarda)",
      "neden": "Yüksek tekme için gereken aktif kalça esnekliği, iki bacakta ayrı.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Y Denge Testi - Alt Ekstremite (Bileşik Skor)",
@@ -962,7 +976,7 @@ window.VERI = {
     {
      "ad": "60 Saniye Mekik",
      "neden": "Tekme ve yumrukta çalışan karın kaslarının dayanıklılığı.",
-     "video": false
+     "video": true
     },
     {
      "ad": "20 m Mekik Koşusu (Beep Test)",
@@ -973,6 +987,7 @@ window.VERI = {
   },
   {
    "ad": "Eskrim",
+   "yol": "/eskrim-testleri/",
    "toplam": 36,
    "testler": [
     {
@@ -1049,6 +1064,7 @@ window.VERI = {
   },
   {
    "ad": "Badminton",
+   "yol": "/badminton-testleri/",
    "toplam": 42,
    "testler": [
     {
@@ -1084,7 +1100,7 @@ window.VERI = {
     {
      "ad": "Şınav (Maksimum Tekrar)",
      "neden": "Üst gövde kuvvet dayanıklılığı; ulusal genç bataryasında yer alır.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Plank (Ön Köprü) Duruş Süresi",
@@ -1130,6 +1146,7 @@ window.VERI = {
   },
   {
    "ad": "Masa tenisi",
+   "yol": "/masa-tenisi-testleri/",
    "toplam": 40,
    "testler": [
     {
@@ -1185,7 +1202,7 @@ window.VERI = {
     {
      "ad": "Mott-Lockhart Masa Tenisi Duvar Testi (Backboard Test)",
      "neden": "Art arda kontrollü vuruş hızı; temel vuruş becerisi.",
-     "video": false
+     "video": true
     },
     {
      "ad": "Plank (Ön Köprü) Duruş Süresi",
