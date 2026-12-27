@@ -172,6 +172,14 @@ h3.next{margin-top:36px}
 .samples ul{margin:22px 0 30px;padding-left:22px}.samples li{margin-top:8px}.samples li::marker{color:var(--blue)}
 @media(max-width:760px){.samples article{grid-template-columns:minmax(0,1fr)}}
 
+/* Kadro */
+.kadro{background:var(--deep);color:#fff}
+.kadro ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 44px;margin:44px 0 0;padding:0;list-style:none}
+.kadro li{border-top:3px solid var(--lime);padding-top:20px}
+.kadro h3{font-size:clamp(23px,2.3vw,30px);line-height:1.15;margin-bottom:10px}
+.kadro p{color:#d5e0f2}.kadro li p+p{color:#fff;font-weight:600}
+@media(max-width:940px){.kadro ul{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:28px}.kadro li{padding-top:16px}.kadro h3{margin-bottom:6px}}
+
 /* Telefonda açılan menü */
 .menu{display:none;border:0!important}
 .menu summary{display:flex;align-items:center;min-height:44px;padding:0 36px 0 14px;font-size:16px;border:2px solid #ffffff59;border-radius:8px}
