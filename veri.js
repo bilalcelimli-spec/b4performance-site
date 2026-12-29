@@ -1,6 +1,6 @@
 window.VERI = {
- "test": 236,
- "video": 118,
+ "test": 237,
+ "video": 119,
  "branslar": [
   {
    "ad": "Futbol",
@@ -149,7 +149,7 @@ window.VERI = {
   {
    "ad": "Voleybol",
    "yol": "/voleybol-testleri/",
-   "toplam": 45,
+   "toplam": 46,
    "testler": [
     {
      "ad": "Ayakta Uzanma Yüksekliği (Tek El)",
